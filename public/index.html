@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Meloman · Home</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <div class="top-bar">
+        <div style="flex:1"></div>
+        <div class="lang-switch">
+          <button onclick="setLang('en')" id="langEn">EN</button>
+          <button onclick="setLang('ru')" id="langRu">RU</button>
+        </div>
+      </div>
+
+      <!-- HERO с винилом -->
+      <section class="hero-music">
+        <div>
+          <h1 data-i18n="welcomeHero">All your music, one place.</h1>
+          <p data-i18n="welcomeHeroSub">Search, listen, save, build playlists.</p>
+          <a href="/search.html" class="btn-primary" style="display:inline-flex">
+            🔍 <span data-i18n="search">Search</span>
+          </a>
+        </div>
+        <div class="hero-vinyl">
+          <div class="vinyl">
+            <img class="vinyl-artwork" src="https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1c/6b/2e/1c6b2e1d-2f1a-3d5e-9c8b-7a6e5d4c3b2a/cover.jpg/600x600bb.jpg" alt="">
+            <div class="vinyl-label"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Track of the day -->
+      <h2 data-i18n="randomTrack">Track of the day</h2>
+      <div id="randomBlock"></div>
+
+      <!-- Genres -->
+      <h2 data-i18n="browseGenres">Browse by genre</h2>
+      <div id="genres" class="grid" style="grid-template-columns:repeat(auto-fill,minmax(160px,1fr))"></div>
+
+      <!-- Popular -->
+      <h2 data-i18n="popular">Popular right now</h2>
+      <div id="popular" class="grid"></div>
+    </main>
+  </div>
+  <script src="/js/i18n.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>
